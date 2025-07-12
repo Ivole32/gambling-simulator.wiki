@@ -6,6 +6,6 @@ This game does not involve real money and is intended for entertainment purposes
 It is designed to provide a safe alternative to gambling, and is not meant to encourage addictive behavior.
 If you struggle with gambling addiction, please seek professional help — this game aims to support your journey toward healthier habits.
 
-**Installation:** [`Test`](#Installation)
+**Installation:** [`Test`](#installation)
 **Usage:**
 **Support:**
